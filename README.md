@@ -17,3 +17,10 @@ The model does not beat the baseline, so its predictions are not reliable.
 
 ## Confusion matrix
 ![Confusion matrix](confusion_matrix.png)
+
+## Tech stack
+Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib, FastAPI, PostgreSQL, HTML/CSS/JavaScript, Swagger UI, VS Code
+
+## Web page (HTML frontend)
+    python -m uvicorn web:app --port 8001
+Then open http://127.0.0.1:8001/ui
