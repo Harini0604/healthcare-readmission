@@ -14,3 +14,6 @@ The model does not beat the baseline, so its predictions are not reliable.
     python -m pip install -r requirements.txt
     python -m uvicorn app:app
     python -m streamlit run streamlit_app.py   # in a second terminal
+
+## Confusion matrix
+![Confusion matrix](confusion_matrix.png)
