@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<meta charset="utf-8">
+<title>Patient Readmission Prediction</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 480px; margin: 30px auto; padding: 0 16px; }
+  label { display: block; margin-top: 12px; }
+  input, select, button { width: 100%; padding: 8px; box-sizing: border-box; }
+  button { margin-top: 16px; }
+</style>
+<h1>Patient Readmission Prediction</h1>
+<p>Educational prototype. The model is not reliable for medical decisions.</p>
+<form id="form"><button>Predict</button></form>
+<h2 id="result"></h2>
+<script>
+const form = document.getElementById("form");
+const result = document.getElementById("result");
+
+fetch("/fields").then(r => r.json()).then(fields => {
+  for (const f of fields) {
+    const label = document.createElement("label");
+    label.textContent = f.name;
+    const box = document.createElement(f.options ? "select" : "input");
+    box.name = f.name;
+    if (f.options) f.options.forEach(o => box.add(new Option(o, o)));
+    else { box.type = "number"; box.step = "any"; box.value = f.value; box.required = true; }
+    label.append(box);
+    form.insertBefore(label, form.lastElementChild);
+  }
+});
+
+form.onsubmit = async e => {
+  e.preventDefault();
+  const patient = {};
+  for (const box of form.querySelectorAll("input, select"))
+    patient[box.name] = box.type === "number" ? Number(box.value) : box.value;
+  const r = await fetch("/predict", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ patient })
+  });
+  const data = await r.json();
+  result.textContent = r.ok ? "Predicted readmission: " + data.predicted_readmission : JSON.stringify(data);
+};
+</script>
