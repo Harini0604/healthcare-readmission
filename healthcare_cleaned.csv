@@ -1,0 +1,121 @@
+﻿Patient_ID,Patient_Name,Age,Gender,Hospital,Department,Diagnosis,Doctor,Admission_Date,Discharge_Date,Length_of_Stay_Days,Bill_Amount_INR,Payment_Mode,Readmission_30_Days,Satisfaction_Score
+P1001,Meera,58.5,Female,Metro Health,Cardiology,Cardiac issue,Dr. Kumar,2025-11-24,2025-11-26,2.0,50312.225,Cash,Unknown,1.0
+P1002,Aarav,58.5,Unknown,City Care Hospital,Emergency,Pneumonia,Dr. Ahmed,2025-10-15,2025-10-20,5.0,50312.225,Insurance,Yes,4.0
+P1003,Meera,58.5,Female,City Care Hospital,Neurology,Pneumonia,Unknown,2025-02-19,,10.0,50312.225,Insurance,Yes,4.0
+P1004,Sara,30.0,Female,GreenLife Medical,Pediatrics,Migraine,Dr. Ahmed,2025-05-29,,1.0,50312.225,Cash,Unknown,4.0
+P1005,Sara,58.5,Unknown,City Care Hospital,Orthopedics,Hypertension,Dr. Ahmed,,2025-07-04,13.0,50312.225,Cash,Unknown,4.0
+P1006,Ananya,58.5,Female,Metro Health,Neurology,Cardiac issue,Unknown,,2025-03-05,14.0,50312.225,Cash,Unknown,7.0
+P1007,Meera,58.5,Female,GreenLife Medical,Unknown,Unknown,Dr. Ahmed,2025-02-16,,0.0,50312.225,Insurance,Yes,5.0
+P1008,Aarav,58.5,Female,Metro Health,Neurology,Unknown,Dr. Priya,2025-11-25,,7.0,50312.225,Unknown,Unknown,4.0
+P1009,Aarav,21.0,Male,GreenLife Medical,Neurology,Migraine,Dr. Kumar,2025-03-20,,10.0,50312.225,Insurance,Yes,7.0
+P1010,Vikram,58.5,Male,Metro Health,Emergency,Migraine,Unknown,2025-05-02,,7.0,50312.225,Insurance,Yes,4.0
+P1011,Sara,58.0,Male,Metro Health,Orthopedics,Migraine,Dr. Kumar,2025-08-13,,15.0,37561.89,Insurance,No,2.0
+P1012,Ananya,58.5,Male,City Care Hospital,Unknown,Migraine,Dr. Sharma,,2025-01-26,9.0,50312.225,Insurance,Yes,4.0
+P1013,Meera,58.5,Male,GreenLife Medical,Pediatrics,Diabetes,Dr. Priya,2025-01-07,2025-07-13,12.0,129643.59,Insurance,No,4.0
+P1014,Unknown,58.5,Unknown,Metro Health,Cardiology,Hypertension,Unknown,2025-04-04,2025-04-11,7.0,131235.65,Cash,No,7.0
+P1015,Kiran,52.0,Male,GreenLife Medical,Neurology,Cardiac issue,Unknown,,2025-09-09,5.0,25113.25,Credit Card,No,1.0
+P1016,Rahul,41.0,Male,Metro Health,Cardiology,Fracture,Dr. Kumar,2025-10-24,,0.0,50312.225,Insurance,Yes,4.0
+P1017,Vikram,80.0,Female,Metro Health,Pediatrics,Migraine,Dr. Ahmed,,2025-10-24,0.0,50312.225,Unknown,Yes,7.0
+P1018,Meera,58.5,Male,City Care Hospital,Neurology,Fracture,Dr. Ahmed,2025-06-11,2025-06-12,1.0,93363.31,Credit Card,No,7.0
+P1019,Meera,79.0,Female,GreenLife Medical,Cardiology,Diabetes,Unknown,2025-06-10,2025-10-14,126.0,50312.225,Cash,No,4.0
+P1020,Meera,58.5,Female,GreenLife Medical,Neurology,Hypertension,Dr. Kumar,2025-04-15,2025-04-22,7.0,38042.63,Credit Card,No,7.0
+P1021,Aarav,72.0,Unknown,GreenLife Medical,Orthopedics,Cardiac issue,Dr. Priya,2025-10-10,2025-10-22,12.0,50312.225,Insurance,Yes,4.0
+P1022,Ananya,58.5,Unknown,City Care Hospital,Orthopedics,Cardiac issue,Dr. Kumar,2025-08-05,,7.0,50312.225,Insurance,Yes,4.0
+P1023,Unknown,90.0,Female,City Care Hospital,Unknown,Pneumonia,Dr. Ahmed,2025-05-17,2025-05-21,4.0,57689.99,Unknown,No,4.0
+P1024,Sara,58.5,Male,City Care Hospital,Neurology,Fracture,Unknown,2025-06-18,2025-06-25,7.0,50312.225,Cash,No,4.0
+P1025,Vikram,78.0,Male,Metro Health,Emergency,Hypertension,Unknown,2025-10-06,,7.0,50312.225,Insurance,Yes,4.0
+P1026,Vikram,85.0,Female,GreenLife Medical,Pediatrics,Cardiac issue,Dr. Ahmed,2025-11-16,2025-11-25,9.0,50312.225,Unknown,No,3.0
+P1027,Kiran,52.0,Unknown,Metro Health,Pediatrics,Diabetes,Dr. Sharma,,,8.0,50312.225,Cash,No,3.0
+P1028,Vikram,58.5,Female,City Care Hospital,Orthopedics,Hypertension,Dr. Kumar,2025-02-13,2025-02-21,8.0,50312.225,Insurance,No,4.0
+P1029,Rahul,58.5,Female,Metro Health,Cardiology,Diabetes,Dr. Sharma,2025-11-19,2025-11-24,5.0,50312.225,Cash,No,1.0
+P1030,Sara,58.5,Unknown,GreenLife Medical,Emergency,Unknown,Dr. Sharma,2025-10-13,,7.0,50312.225,Insurance,Yes,4.0
+P1031,Unknown,58.5,Male,Metro Health,Neurology,Migraine,Dr. Ahmed,2025-11-23,2025-11-30,7.0,50312.225,Insurance,No,3.0
+P1032,Kiran,58.5,Female,GreenLife Medical,Unknown,Cardiac issue,Dr. Kumar,2025-04-29,2025-10-05,159.0,106109.66,Cash,Yes,1.0
+P1033,Kiran,62.0,Unknown,GreenLife Medical,Orthopedics,Diabetes,Dr. Priya,2025-10-22,,7.0,50312.225,Insurance,No,4.0
+P1034,Kiran,58.5,Male,Metro Health,Cardiology,Diabetes,Dr. Sharma,2025-07-27,2025-07-31,4.0,147117.94,Insurance,Yes,4.0
+P1035,Vikram,58.5,Unknown,GreenLife Medical,Neurology,Diabetes,Dr. Sharma,2025-06-17,,5.0,50312.225,Insurance,Yes,4.0
+P1036,Rahul,58.5,Female,City Care Hospital,Unknown,Diabetes,Unknown,2025-05-02,2025-05-02,0.0,30304.42,Credit Card,Yes,3.0
+P1037,Vikram,58.5,Male,Metro Health,Emergency,Cardiac issue,Dr. Priya,2025-11-07,,2.0,16660.76,Unknown,No,2.0
+P1038,Sara,73.0,Male,Metro Health,Pediatrics,Hypertension,Dr. Sharma,,2025-06-06,7.0,50312.225,Credit Card,Yes,7.0
+P1039,Unknown,58.5,Female,Metro Health,Neurology,Pneumonia,Dr. Priya,2025-03-20,,7.0,50312.225,Cash,No,4.0
+P1040,Sara,58.5,Unknown,GreenLife Medical,Pediatrics,Asthma,Unknown,2025-06-22,,7.0,50312.225,Cash,No,2.0
+P1041,Unknown,58.5,Unknown,City Care Hospital,Cardiology,Asthma,Dr. Priya,,,12.0,50312.225,Credit Card,Yes,4.0
+P1042,Sara,58.5,Female,GreenLife Medical,Neurology,Asthma,Dr. Ahmed,2025-08-31,2025-09-15,15.0,50312.225,Cash,Yes,2.0
+P1043,Vikram,58.5,Male,City Care Hospital,Neurology,Migraine,Dr. Ahmed,2025-02-10,2025-06-10,4.0,50312.225,Unknown,Unknown,3.0
+P1044,Unknown,58.5,Male,City Care Hospital,Neurology,Diabetes,Dr. Sharma,,2025-05-21,0.0,50312.225,Insurance,Yes,7.0
+P1045,Rahul,58.5,Female,Metro Health,Neurology,Diabetes,Dr. Priya,2025-02-28,,7.0,11575.28,Cash,Unknown,4.0
+P1046,Vikram,58.5,Male,Metro Health,Cardiology,Diabetes,Dr. Priya,2025-09-25,,11.0,50312.225,Insurance,No,4.0
+P1047,Vikram,21.0,Male,City Care Hospital,Neurology,Asthma,Dr. Sharma,2025-03-30,,1.0,50312.225,Credit Card,Yes,4.0
+P1048,Rahul,58.5,Male,City Care Hospital,Orthopedics,Asthma,Unknown,2025-08-06,2025-08-08,2.0,50312.225,Insurance,Yes,5.0
+P1049,Kiran,58.5,Female,GreenLife Medical,Neurology,Hypertension,Dr. Kumar,2025-07-26,,7.0,65944.95,Cash,Yes,5.0
+P1050,Vikram,58.5,Female,Metro Health,Emergency,Diabetes,Dr. Kumar,,2025-10-23,7.0,50312.225,Credit Card,Yes,2.0
+P1051,Aarav,58.5,Female,City Care Hospital,Pediatrics,Asthma,Dr. Ahmed,2025-03-24,,9.0,50312.225,Insurance,Yes,7.0
+P1052,Unknown,58.5,Unknown,City Care Hospital,Orthopedics,Asthma,Unknown,2025-07-31,2025-07-31,0.0,50312.225,Unknown,No,2.0
+P1053,Kiran,58.5,Male,City Care Hospital,Cardiology,Diabetes,Dr. Kumar,2025-01-15,2025-01-21,6.0,46957.15,Credit Card,Unknown,5.0
+P1054,Kiran,58.5,Female,Metro Health,Orthopedics,Diabetes,Dr. Ahmed,,2025-08-15,14.0,50312.225,Credit Card,Yes,5.0
+P1055,Sara,58.5,Male,Metro Health,Emergency,Diabetes,Dr. Ahmed,2025-02-06,,14.0,50312.225,Cash,No,4.0
+P1056,Kiran,58.5,Female,Metro Health,Orthopedics,Diabetes,Dr. Kumar,2025-07-30,,0.0,50312.225,Credit Card,Yes,7.0
+P1057,Rahul,59.0,Male,GreenLife Medical,Neurology,Pneumonia,Unknown,,,15.0,50312.225,Credit Card,Yes,4.0
+P1058,Vikram,70.0,Female,Metro Health,Cardiology,Cardiac issue,Dr. Kumar,2025-06-12,2025-06-26,14.0,50312.225,Unknown,Yes,1.0
+P1059,Rahul,58.5,Female,Metro Health,Emergency,Fracture,Dr. Priya,2025-01-24,2025-02-02,9.0,50312.225,Insurance,Unknown,4.0
+P1060,Vikram,58.5,Female,City Care Hospital,Unknown,Asthma,Unknown,2025-12-09,,7.0,50312.225,Credit Card,Unknown,5.0
+P1061,Ananya,58.5,Female,GreenLife Medical,Cardiology,Migraine,Dr. Sharma,2025-11-24,,7.0,50312.225,Unknown,Yes,1.0
+P1062,Vikram,2.0,Unknown,City Care Hospital,Pediatrics,Migraine,Dr. Priya,2025-07-22,,7.0,50312.225,Unknown,Yes,3.0
+P1063,Aarav,81.0,Male,GreenLife Medical,Orthopedics,Diabetes,Dr. Ahmed,2025-11-18,,7.0,50312.225,Cash,No,3.0
+P1064,Unknown,58.5,Unknown,GreenLife Medical,Pediatrics,Diabetes,Dr. Sharma,2025-10-04,2025-10-14,10.0,50312.225,Unknown,Yes,4.0
+P1065,Unknown,58.5,Male,Metro Health,Neurology,Cardiac issue,Dr. Ahmed,2025-10-13,,10.0,2580.84,Insurance,Yes,4.0
+P1066,Vikram,83.0,Female,GreenLife Medical,Cardiology,Fracture,Dr. Kumar,2025-11-09,2025-11-15,6.0,50312.225,Insurance,Yes,4.0
+P1067,Rahul,58.5,Female,Metro Health,Cardiology,Diabetes,Unknown,,2025-06-10,3.0,50312.225,Unknown,Yes,4.0
+P1068,Sara,58.5,Male,GreenLife Medical,Neurology,Migraine,Dr. Kumar,,2025-08-29,13.0,50312.225,Cash,Yes,1.0
+P1069,Meera,58.5,Unknown,Metro Health,Orthopedics,Migraine,Dr. Priya,2025-01-26,2025-02-04,9.0,50312.225,Insurance,Yes,3.0
+P1070,Rahul,23.0,Male,GreenLife Medical,Orthopedics,Pneumonia,Dr. Kumar,2025-08-03,,7.0,99328.12,Cash,Yes,4.0
+P1071,Meera,58.5,Female,Metro Health,Orthopedics,Hypertension,Unknown,2025-09-27,2025-09-29,2.0,50312.225,Insurance,Yes,7.0
+P1072,Meera,88.0,Male,GreenLife Medical,Orthopedics,Diabetes,Dr. Priya,2025-07-25,,12.0,50312.225,Cash,Unknown,4.0
+P1073,Meera,58.5,Unknown,Metro Health,Cardiology,Unknown,Dr. Priya,,2025-07-30,15.0,50312.225,Insurance,Yes,7.0
+P1074,Vikram,94.0,Male,City Care Hospital,Unknown,Diabetes,Dr. Kumar,2025-07-24,2025-08-05,12.0,50312.225,Insurance,Yes,4.0
+P1075,Sara,58.5,Unknown,Metro Health,Emergency,Hypertension,Dr. Ahmed,2025-03-08,2025-08-03,0.0,50312.225,Cash,Unknown,4.0
+P1076,Meera,29.0,Unknown,GreenLife Medical,Orthopedics,Cardiac issue,Unknown,2025-03-21,,14.0,50312.225,Unknown,Yes,1.0
+P1077,Aarav,58.5,Female,City Care Hospital,Emergency,Diabetes,Dr. Priya,2025-04-03,2025-04-10,7.0,50312.225,Cash,No,4.0
+P1078,Meera,58.5,Male,City Care Hospital,Orthopedics,Hypertension,Dr. Kumar,2025-08-03,2025-08-16,13.0,50312.225,Insurance,No,7.0
+P1079,Vikram,28.0,Female,Metro Health,Unknown,Unknown,Dr. Ahmed,2025-08-01,2025-08-08,7.0,52103.34,Cash,Yes,1.0
+P1080,Sara,58.5,Male,City Care Hospital,Unknown,Cardiac issue,Dr. Priya,2025-04-15,2025-04-23,8.0,50312.225,Unknown,No,4.0
+P1081,Meera,95.0,Unknown,GreenLife Medical,Emergency,Cardiac issue,Dr. Sharma,2025-02-06,2025-02-17,11.0,50312.225,Insurance,Yes,3.0
+P1082,Ananya,58.5,Female,Metro Health,Emergency,Unknown,Dr. Kumar,,2025-11-26,13.0,13675.42,Credit Card,No,4.0
+P1083,Sara,66.0,Male,Metro Health,Orthopedics,Migraine,Dr. Kumar,2025-03-28,2025-03-29,1.0,50312.225,Cash,Unknown,3.0
+P1084,Sara,58.5,Unknown,Metro Health,Pediatrics,Fracture,Dr. Sharma,2025-02-08,2025-12-02,297.0,50312.225,Unknown,Yes,5.0
+P1085,Aarav,46.0,Male,GreenLife Medical,Neurology,Diabetes,Dr. Kumar,,2025-10-30,0.0,50312.225,Cash,Yes,1.0
+P1086,Unknown,58.5,Male,GreenLife Medical,Cardiology,Unknown,Dr. Priya,2025-08-19,2025-08-24,5.0,75454.41,Insurance,No,3.0
+P1087,Aarav,58.5,Unknown,Metro Health,Pediatrics,Diabetes,Dr. Ahmed,2025-07-06,,10.0,50312.225,Insurance,Yes,5.0
+P1088,Sara,43.0,Male,Metro Health,Emergency,Fracture,Unknown,2025-11-05,,3.0,50312.225,Insurance,Yes,4.0
+P1089,Sara,58.5,Male,City Care Hospital,Orthopedics,Pneumonia,Dr. Sharma,2025-07-03,,15.0,76519.03,Cash,Yes,5.0
+P1090,Kiran,70.0,Female,City Care Hospital,Orthopedics,Fracture,Dr. Sharma,2025-02-21,2025-08-03,163.0,50312.225,Unknown,Yes,4.0
+P1091,Unknown,58.5,Unknown,City Care Hospital,Pediatrics,Diabetes,Dr. Sharma,2025-08-16,2025-08-24,8.0,50312.225,Cash,No,3.0
+P1092,Meera,33.0,Female,Metro Health,Cardiology,Asthma,Dr. Kumar,2025-04-13,2025-04-16,3.0,50312.225,Cash,No,4.0
+P1093,Aarav,58.5,Female,Metro Health,Pediatrics,Migraine,Dr. Sharma,2025-02-16,2025-02-22,6.0,50312.225,Insurance,Yes,2.0
+P1094,Rahul,18.0,Unknown,Metro Health,Unknown,Diabetes,Unknown,2025-06-21,2025-06-24,3.0,50312.225,Credit Card,No,3.0
+P1095,Vikram,55.0,Male,City Care Hospital,Orthopedics,Cardiac issue,Unknown,,2025-10-23,15.0,50312.225,Insurance,Unknown,1.0
+P1096,Kiran,58.5,Male,Metro Health,Pediatrics,Migraine,Unknown,,2025-12-05,15.0,50312.225,Unknown,Yes,4.0
+P1097,Aarav,70.0,Female,GreenLife Medical,Pediatrics,Asthma,Dr. Kumar,2025-02-04,2025-02-19,15.0,50312.225,Cash,Yes,2.0
+P1098,Rahul,18.0,Unknown,Metro Health,Unknown,Diabetes,Dr. Priya,2025-10-25,2025-11-03,9.0,50312.225,Insurance,Yes,5.0
+P1099,Kiran,26.0,Unknown,Metro Health,Unknown,Asthma,Dr. Kumar,2025-04-14,2025-04-14,0.0,50312.225,Insurance,Yes,4.0
+P1100,Kiran,58.5,Male,City Care Hospital,Unknown,Diabetes,Dr. Ahmed,2025-05-20,2025-05-22,2.0,50312.225,Insurance,Yes,4.0
+P1101,Sara,58.5,Female,GreenLife Medical,Neurology,Diabetes,Unknown,,2025-11-09,4.0,48521.11,Insurance,Yes,7.0
+P1102,Meera,58.5,Female,Metro Health,Emergency,Pneumonia,Unknown,2025-01-22,2025-02-01,10.0,41546.03,Cash,Yes,7.0
+P1103,Sara,58.5,Female,Metro Health,Cardiology,Fracture,Dr. Sharma,2025-01-18,2025-01-21,3.0,50312.225,Insurance,Unknown,3.0
+P1104,Meera,58.5,Male,Metro Health,Orthopedics,Diabetes,Unknown,,,10.0,50312.225,Credit Card,Yes,7.0
+P1105,Meera,58.5,Female,City Care Hospital,Unknown,Diabetes,Dr. Ahmed,2025-04-20,,8.0,50312.225,Cash,Unknown,5.0
+P1106,Meera,58.5,Female,City Care Hospital,Orthopedics,Diabetes,Dr. Kumar,2025-06-03,,4.0,50312.225,Credit Card,No,3.0
+P1107,Kiran,58.5,Unknown,GreenLife Medical,Cardiology,Fracture,Dr. Ahmed,2025-11-10,2025-11-11,1.0,50312.225,Unknown,Unknown,4.0
+P1108,Meera,58.5,Male,City Care Hospital,Neurology,Fracture,Dr. Priya,2025-03-07,,4.0,75678.14,Credit Card,Unknown,5.0
+P1109,Meera,58.5,Male,Metro Health,Orthopedics,Fracture,Dr. Priya,2025-02-10,,7.0,50312.225,Insurance,Yes,1.0
+P1110,Aarav,58.5,Female,Metro Health,Neurology,Asthma,Dr. Sharma,2025-11-25,,7.0,50312.225,Credit Card,No,2.0
+P1111,Sara,58.5,Male,City Care Hospital,Pediatrics,Pneumonia,Dr. Ahmed,,2025-02-04,7.0,50312.225,Cash,Unknown,2.0
+P1112,Rahul,60.0,Male,City Care Hospital,Neurology,Cardiac issue,Unknown,,2025-06-19,6.0,50312.225,Credit Card,Unknown,4.0
+P1113,Unknown,58.5,Male,City Care Hospital,Emergency,Unknown,Dr. Sharma,2025-08-04,,4.0,50312.225,Credit Card,Yes,1.0
+P1114,Meera,58.5,Female,City Care Hospital,Neurology,Pneumonia,Dr. Sharma,2025-05-25,2025-06-08,14.0,43219.38,Insurance,Unknown,4.0
+P1115,Meera,58.5,Female,City Care Hospital,Emergency,Pneumonia,Dr. Ahmed,2025-07-05,2025-07-13,8.0,50312.225,Cash,Unknown,4.0
+P1116,Unknown,6.0,Male,GreenLife Medical,Orthopedics,Unknown,Dr. Priya,2025-09-14,,7.0,50312.225,Cash,No,5.0
+P1117,Unknown,58.5,Unknown,City Care Hospital,Pediatrics,Pneumonia,Dr. Kumar,,,7.0,50312.225,Unknown,Yes,1.0
+P1118,Rahul,58.5,Male,Metro Health,Emergency,Fracture,Dr. Priya,2025-11-02,,14.0,50312.225,Insurance,No,1.0
+P1119,Kiran,58.5,Male,Metro Health,Unknown,Hypertension,Dr. Priya,2025-08-14,,7.0,50312.225,Unknown,No,4.0
+P1120,Unknown,58.5,Female,City Care Hospital,Neurology,Unknown,Dr. Ahmed,2025-10-06,,7.0,50312.225,Unknown,No,7.0
